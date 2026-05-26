@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark {
+  @apply bg-gray-900 text-white;
+}
+.light {
+  @apply bg-white text-gray-900;
+}
